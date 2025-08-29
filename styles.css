@@ -1,3 +1,18 @@
+body {
+  background: linear-gradient(to right, black, white);
+}
+
+
 h1{
     color: aliceblue;
+    text-align: center;
 }
+
+h2{
+    color: aliceblue;
+    text-align: center;
+}
+
+.recherche{
+    color: aliceblue;
+    text-align: center;}

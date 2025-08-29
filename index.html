@@ -4,7 +4,8 @@
     <title>BibleVersets</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="">    
+    <link rel="stylesheet" href="styles.css">  
+    <script src="script.js"></script>
 <title>Document</title>
 </head>
 <body>
@@ -15,12 +16,11 @@
 <main>
     <form>
     <div class="recherche">
-    <label for="Ancien Testament">Ancien Testament
-    <input type="radio" name="choice" value="1">
-    </label>
-    <label for="Nouveau Testament">Nouveau Testament
-    <input type="radio" name="choice" value="2">
-    </label>
+    <label for="Ancien Testament">Ancien Testament</label>
+    <input type="radio" id="radioAnTestament" name="choice" value="1">
+    <label for="Nouveau Testament">Nouveau Testament</label>
+    <input type="radio" id="radioNTestament" name="choice" value="2">
+    <ul id="listeLivres"></ul>
     <input type="text" id="searchInput" placeholder="Entrez le contenu du verset">
     <button>Rechercher</button>
     </form>
